@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEXEL | Digital Marketing & Creative Agency</title>
+    <meta name="description" content="VEXEL is a creative digital marketing and design agency building brands that stand out with strategic design and impactful content.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">VEXEL<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#contact" class="btn btn-outline btn-sm">Let's Talk</a></li>
+            </ul>
+            <div class="hamburger">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('assets/images/hero_bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="reveal-up">We Build Brands<br>That <span class="text-accent">Stand Out.</span></h1>
+            <p class="hero-subtext reveal-up delay-1">Digital marketing, product design, and social media growth &mdash; all in one place.</p>
+            <div class="hero-cta reveal-up delay-2">
+                <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+                <a href="#contact" class="btn btn-outline">Start a Project</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container about-container">
+            <div class="about-text scroll-reveal">
+                <h2>VEXEL is a creative digital marketing and design agency.</h2>
+                <p>Helping brands grow through strategic design and impactful content. We bridge the gap between aesthetics and performance.</p>
+            </div>
+            <div class="about-stats scroll-reveal">
+                <div class="stat-card">
+                    <h3 class="stat-number text-accent">5+</h3>
+                    <p class="stat-label">Years Experience</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number text-accent">20+</h3>
+                    <p class="stat-label">Clients Handled</p>
+                </div>
+                <div class="stat-card stat-wide">
+                    <h3 class="stat-number text-accent"><i data-lucide="leaf"></i></h3>
+                    <p class="stat-label">Expertise in biodegradable product branding</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span>WE DON'T JUST DESIGN — WE BUILD BRANDS <span class="text-accent">•</span> STRATEGY MEETS CREATIVITY <span class="text-accent">•</span> FOCUSED ON RESULTS AND GROWTH <span class="text-accent">•</span></span>
+                <span>WE DON'T JUST DESIGN — WE BUILD BRANDS <span class="text-accent">•</span> STRATEGY MEETS CREATIVITY <span class="text-accent">•</span> FOCUSED ON RESULTS AND GROWTH <span class="text-accent">•</span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">What We Do</span>
+                <h2>Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon"><i data-lucide="box"></i></div>
+                    <h3>Product Packaging Design</h3>
+                    <p>Minimalist, eco-friendly, and premium packaging designs that capture attention.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="service-icon"><i data-lucide="smartphone"></i></div>
+                    <h3>Social Media Management</h3>
+                    <p>Building engaged communities with strategic scheduling and high-quality posts.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-2">
+                    <div class="service-icon"><i data-lucide="pen-tool"></i></div>
+                    <h3>Poster & Ad Design</h3>
+                    <p>High-converting visuals for digital advertising and physical promotions.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon"><i data-lucide="video"></i></div>
+                    <h3>Video Content Creation</h3>
+                    <p>Dynamic reels, shorts, and promotional videos to captivate your audience.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="service-icon"><i data-lucide="crosshair"></i></div>
+                    <h3>Brand Identity & Strategy</h3>
+                    <p>Logos, typography, color palettes, and full brand guidelines for cohesive identity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Selected Works</span>
+                <h2>Our Portfolio</h2>
+            </div>
+            
+            <div class="portfolio-filters scroll-reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="packaging">Packaging</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="video">Videos</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Item 1 -->
+                <div class="portfolio-item filter-packaging scroll-reveal">
+                    <div class="portfolio-img" style="background-image: linear-gradient(rgba(0,0,0,0), rgba(230,0,0,0.1)), url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop');"></div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Eco-Glow Packaging</h4>
+                            <p>Biodegradable Skincare Branding</p>
+                        </div>
+                        <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="portfolio-item filter-social scroll-reveal delay-1">
+                    <div class="portfolio-img" style="background-image: url('assets/images/portfolio_social.png');"></div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Neon Drive Campaign</h4>
+                            <p>Social Media Ad Creatives</p>
+                        </div>
+                        <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="portfolio-item filter-video scroll-reveal delay-2">
+                    <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1578022761797-b8636ac1773c?q=80&w=800&auto=format&fit=crop');"></div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Velocity Motion</h4>
+                            <p>Brand Reveal Reel</p>
+                        </div>
+                        <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="portfolio-item filter-packaging scroll-reveal">
+                    <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?q=80&w=800&auto=format&fit=crop');"></div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Pure Aura</h4>
+                            <p>Minimalist Perfume Box</p>
+                        </div>
+                        <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Impact -->
+    <section class="impact section-padding" id="impact">
+        <div class="container">
+            <div class="impact-grid border-container scroll-reveal">
+                <div class="impact-content">
+                    <h2>Our Impact Across Industries</h2>
+                    <p>For over 5 years, we've partnered with forward-thinking companies to deliver results that matter.</p>
+                </div>
+                <div class="impact-list">
+                    <div class="impact-item">
+                        <div class="impact-header">
+                            <span class="impact-number">20+</span>
+                            <h4>Brands Scaled</h4>
+                        </div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-header">
+                            <span class="impact-number"><i data-lucide="globe"></i></span>
+                            <h4>Global Reach</h4>
+                        </div>
+                        <p class="text-sm">Working with diverse, international clients.</p>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-header">
+                            <span class="impact-number"><i data-lucide="leaf"></i></span>
+                            <h4>Eco-Focus</h4>
+                        </div>
+                        <p class="text-sm">Specializing in sustainable & biodegradable branding.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Client Love</span>
+                <h2>What They Say</h2>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <div class="quote-icon"><i data-lucide="quote"></i></div>
+                    <p class="testimonial-text">"VEXEL completely transformed our visual identity. Their approach to our biodegradable packaging was both stunning and functional."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop');"></div>
+                        <div>
+                            <h4>Alex J.</h4>
+                            <span>Founder, EcoAura</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card scroll-reveal delay-1">
+                    <div class="quote-icon"><i data-lucide="quote"></i></div>
+                    <p class="testimonial-text">"The social media growth we experienced after VEXEL took over was mind-blowing. True professionals with a sharp modern aesthetic."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop');"></div>
+                        <div>
+                            <h4>Sarah T.</h4>
+                            <span>Marketing Director</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding" id="contact">
+        <div class="container cta-container scroll-reveal">
+            <h2>Let's Build Your<br><span class="text-accent">Brand Together.</span></h2>
+            <p>Ready to stand out? Connect with us to start your next big project.</p>
+            <a href="mailto:buildwithvexel@gmail.com" class="btn btn-primary btn-large">Start Your Project <i data-lucide="arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">VEXEL<span class="dot">.</span></a>
+                <p>Strategy meets creativity.</p>
+            </div>
+            
+            <div class="footer-contact">
+                <a href="mailto:buildwithvexel@gmail.com" class="footer-link"><i data-lucide="mail"></i> buildwithvexel@gmail.com</a>
+                <a href="tel:+919747243293" class="footer-link"><i data-lucide="phone"></i> +91 9747243293</a>
+                <a href="https://instagram.com/buildwithvexel" target="_blank" rel="noopener noreferrer" class="footer-link"><i data-lucide="instagram"></i> @buildwithvexel</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 VEXEL Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
